@@ -5,4 +5,4 @@ Contributing Firms
 
 ### Courses
 
-Affinity 1.9 Overview
+
