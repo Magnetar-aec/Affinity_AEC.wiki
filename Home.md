@@ -5,5 +5,5 @@ Contributing Firms
 
 ### Courses
 
-[101 – Overview for AEC (1.9)](https://github.com/Magnetar-aec/Affinity_AEC/wiki/101-%E2%80%93-Overview-for-AEC-(1.9))
+[Overview-for-AEC-(1.9)-(%23AF10101v1)](https://github.com/Magnetar-aec/Affinity_AEC/wiki/101-%E2%80%93-Overview-for-AEC-(1.9)-(%23AF10101v1))
 
