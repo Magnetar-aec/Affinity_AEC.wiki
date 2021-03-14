@@ -5,7 +5,7 @@ https://www.youtube.com/watch?v=xQZjLYCzOOw
 
 https://github.com/Magnetar-aec/Affinity_AEC/releases/download/101-01-v01/100_01.Overview_v1.zip
 
-## Content by Time Stamp 
+## Video by Time Stamp 
 * 0:00 Overview  
   * https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s
 * 01:56 Building Section Start with Flood Selection in Photo 
