@@ -3,9 +3,9 @@ https://www.youtube.com/watch?v=xQZjLYCzOOw
 
 ## Context by Time Stamp 
 * 0:00 Overview  
-https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s
+ * https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s
 * 01:56 Building Section Start with Flood Selection in Photo 
-* * https://www.youtube.com/watch?v=xQZjLYCzOOw&t=116s
+* https://www.youtube.com/watch?v=xQZjLYCzOOw&t=116s
 * 06:50 Create Mask from Selection
 https://www.youtube.com/watch?v=xQZjLYCzOOw&t=410s
 * 07:30 Save with History
