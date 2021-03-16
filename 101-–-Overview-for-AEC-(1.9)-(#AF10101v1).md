@@ -7,7 +7,7 @@ https://github.com/Magnetar-aec/Affinity_AEC/releases/download/101-01-v01/100_01
 
 ## Video by Time Stamp 
 * 0:00 Overview  
-  * https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s
+  * [https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s](https://www.youtube.com/watch?v=xQZjLYCzOOw&t=0s)
 * 01:56 Building Section Start with Flood Selection in Photo 
   * https://www.youtube.com/watch?v=xQZjLYCzOOw&t=116s
 * 06:50 Create Mask from Selection
