@@ -1,6 +1,6 @@
 # Description
 
-A walkthrough of the Affinity tools in version 1.9 that aims to give an overview of the platform in a context of a workflow.  The workflow illustrates a building section being edited in Photo, Artboards developed in Designer and a Basic Document assembled in Publisher.  
+A walkthrough of the Affinity tools in version 1.9 that gives an overview of the platform in a context of an AEC workflow.  The workflow illustrates a building section being edited in Photo, Artboards developed in Designer and a Basic Document assembled in Publisher.  
 
 All images used are licensed via the links in the images text file in the images folder.
 
